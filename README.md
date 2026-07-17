@@ -36,6 +36,8 @@ npm run test:e2e
 
 LaunchDeck uses system Google Chrome for Playwright in this repo so local e2e tests do not require downloading a bundled browser when Chrome is already installed.
 
+GitHub Actions runs linting, unit tests, a production build, and a dependency audit on every pull request and push to `main`. Dependabot keeps npm and workflow dependencies visible.
+
 ## Safety Model
 
 LaunchDeck is intentionally local-first:
